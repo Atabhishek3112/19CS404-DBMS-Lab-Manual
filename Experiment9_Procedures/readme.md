@@ -1,4 +1,4 @@
-# Experiment 9: PL/SQL – Procedures and Functions
+[# Experiment 9: PL/SQL – Procedures and Functions
 
 ## AIM
 To understand and implement procedures and functions in PL/SQL for performing various operations such as calculations, decision-making, and looping.
@@ -124,3 +124,4 @@ Multiplication table of 5:
 
 ## RESULT
 Thus, the PL/SQL programs using procedures and functions were written, compiled, and executed successfully.
+](https://github.com/abinaya-g/19CS404-DBMS-Lab-Manual/)
